@@ -1,0 +1,25 @@
+/* Spacing system: 4 / 8 / 12 / 16 / 24 px. One rhythm for every screen. */
+.proto-bar{position:sticky;top:0;z-index:5}
+.screen{gap:16px}
+.fhead{align-items:center;gap:12px}
+.assign-card{display:flex;flex-direction:column;gap:12px;padding:16px}
+.assign-card :is(h1,p){margin:0}
+.assign-card__top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.status-card{display:flex;flex-direction:column;gap:12px;padding:16px}
+.status-card .dist-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.status-card .track{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+.status-card .meta{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--color-border);padding-top:12px;font-size:14px;color:var(--color-text-muted)}
+.status-card .meta span:first-child{display:flex;align-items:center;gap:8px}
+.pinned{display:flex;flex-direction:column;gap:12px}
+.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.link-row{display:flex;align-items:center;justify-content:space-evenly;gap:12px}
+.btn .ic{width:20px;height:20px;flex:none}
+.banner{align-items:flex-start;gap:12px}
+.banner .ic{width:24px;height:24px;flex:none}
+.sheet__sec{gap:12px}
+.demo-acc{display:flex;flex-direction:column;gap:8px}
+.login{gap:24px}
+.login__card{gap:16px}
+.login__links{display:flex;justify-content:center}
+/* Toasts sit below the demo bar so they never cover it. */
+.toasts{top:calc(env(safe-area-inset-top,0px) + 60px)}

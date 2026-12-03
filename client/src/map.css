@@ -1,0 +1,9 @@
+/* The map is its own stacking context: Leaflet's internal z-indexes (up to 1000) stay inside it. */
+.minimap.leaflet-container{position:relative;z-index:0;isolation:isolate;flex:none;width:100%;height:190px;overflow:hidden;
+  border:1px solid var(--color-border);border-radius:var(--radius-lg);background:var(--color-map-bg);font-family:var(--font-sans)}
+.minimap .leaflet-control-attribution{font-size:12px}
+.mk{width:28px;height:28px;border-radius:50%;border:3px solid var(--color-surface);display:grid;place-items:center;color:var(--color-surface);font-weight:700;font-size:14px}
+.mk--you{background:var(--color-primary)}
+.mk--alert{background:var(--color-critical)}
+.banner .btn{margin-top:10px}
+textarea.input{min-height:96px;padding-top:12px;resize:vertical}
